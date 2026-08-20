@@ -42,7 +42,7 @@ are other crates that can give you this behavior
 [https://github.com/koenichiwa/launchd](https://github.com/koenichiwa/launchd), or you can hard code them as strings
 which is what I prefer. 
 
-Here is an example of how I do that in my [srhd](https://github.com/sylvanfranklin/srhd) crate.
+Here is an example of how I do that in my [srhd](https://crates.io/crates/srhd) crate.
 
 ```rs
 pub fn install(ctl: &launchctl::Service) -> Result<(), Error> {
